@@ -16,9 +16,9 @@
 {"fromType":"Insight","from":"ins_event_naver_1380002251064","toType":"Instrument","to":"KRX:105560"}
 {"fromType":"Insight","from":"ins_event_naver_1380002251064","toType":"Instrument","to":"XNAS:AAPL"}
 {"fromType":"Insight","from":"ins_event_naver_1380002251064","toType":"Instrument","to":"XNAS:MSFT"}
-{"fromType":"Insight","from":"ins_event_naver_2770005848897","toType":"Instrument","to":"KRX:015760"}
-{"fromType":"Insight","from":"ins_event_naver_2770005848897","toType":"Instrument","to":"XNAS:AAPL"}
-{"fromType":"Insight","from":"ins_event_naver_2770005848897","toType":"Instrument","to":"XNAS:MSFT"}
+{"fromType":"Insight","from":"ins_event_naver_2930000094047","toType":"Instrument","to":"KRX:096770"}
+{"fromType":"Insight","from":"ins_event_naver_2930000094047","toType":"Instrument","to":"KRX:105560"}
+{"fromType":"Insight","from":"ins_event_naver_2930000094047","toType":"Instrument","to":"XNYS:JPM"}
 {"fromType":"Insight","from":"ins_event_naver_6290000557721","toType":"Instrument","to":"KRX:105560"}
 {"fromType":"Insight","from":"ins_event_naver_6290000557721","toType":"Instrument","to":"XNAS:AAPL"}
 {"fromType":"Insight","from":"ins_event_naver_6290000557721","toType":"Instrument","to":"XNAS:MSFT"}
